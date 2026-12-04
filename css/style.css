@@ -35,7 +35,9 @@ ul, ol { list-style: none; }
 /* ===== Topo ===== */
 .topo { position: fixed; top: 0; left: 0; right: 0; z-index: 10; background: rgba(255, 255, 255, .96); backdrop-filter: blur(8px); border-bottom: 1px solid #e1e8f2; transition: background-color .2s, border-color .2s; }
 .topo-conteudo { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.logo { display: inline-flex; flex-direction: column; flex-shrink: 0; font-size: 1.4rem; font-weight: 700; line-height: 1.15; color: var(--branco); }
+.logo { display: inline-flex; align-items: center; gap: 12px; flex-shrink: 0; font-size: 1.4rem; font-weight: 700; line-height: 1.15; color: var(--branco); }
+.logo-imagem { display: block; width: 52px; height: 52px; flex-shrink: 0; object-fit: contain; border: 1px solid #dce5ef; border-radius: 50%; background: var(--branco); }
+.logo-texto { display: flex; flex-direction: column; }
 .logo-complemento { margin-top: 3px; font-size: .7rem; font-weight: 500; letter-spacing: .04em; color: var(--azul-claro); }
 .topo .logo { color: var(--azul-escuro); }
 .topo .logo-complemento { color: var(--azul); }
@@ -182,6 +184,8 @@ details p { margin-top: 10px; color: var(--texto-claro); }
 /* ===== Rodapé ===== */
 .rodape { background: var(--azul-escuro); color: #b4c1d8; padding: 40px 0 20px; font-size: .92rem; }
 .rodape-conteudo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
+.rodape .logo { margin-bottom: 16px; }
+.rodape .logo-imagem { width: 64px; height: 64px; }
 .rodape-credito { text-align: center; margin-top: 30px; font-size: .8rem; color: #7f8fae; }
 .rodape-regioes { display: inline-block; margin-top: 8px; color: #c4d7f2; font-size: .75rem; }
 .rodape-regioes:hover { text-decoration: underline; text-underline-offset: 4px; }
