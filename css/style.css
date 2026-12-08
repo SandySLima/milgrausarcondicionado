@@ -190,6 +190,44 @@ details p { margin-top: 10px; color: var(--texto-claro); }
 .rodape-regioes { display: inline-block; margin-top: 8px; color: #c4d7f2; font-size: .75rem; }
 .rodape-regioes:hover { text-decoration: underline; text-underline-offset: 4px; }
 
+/* Instagram no rodapé */
+.rodape-instagram {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.rodape-instagram > p:first-child {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.rodape-instagram a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    color: #c4d7f2;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.rodape-instagram a:hover {
+    color: #ffffff;
+}
+
+.rodape-instagram svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.rodape-instagram > p:last-child {
+    font-size: 0.82rem;
+    color: #b4c1d8;
+}
+
+
 /* ===== Botão fixo do WhatsApp ===== */
 .whatsapp-fixo {
     position: fixed; right: 18px; bottom: 18px; z-index: 20; display: grid; place-items: center;
